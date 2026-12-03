@@ -1,135 +1,112 @@
-ABOUT THE PROJECT
+# Selenium Automation Testing – Ndosi Website
 
-This repository contains my first practical Selenium WebDriver automation testing project, developed as part of my journey into Software Test Automation.
+---
 
-I am currently attending a Test Automation Bootcamp, where the first month focused on Selenium fundamentals and the core principles of web automation. After completing the first month of training and earning my certificate of completion, I started putting the concepts I had learned into practice through this project.
+## 📌 ABOUT THE PROJECT
 
-The project focuses on automating a user journey on the Ndosi Web Application, covering everything from logging into the application to navigating through the website and placing an order.
+This repository contains my first practical **Selenium WebDriver automation testing project**, developed as part of my journey into Software Test Automation.
+
+I am currently attending a Test Automation Bootcamp, where the second month focused on Selenium fundamentals and the core principles of web automation. After completing the second month of training and earning my certificate of completion, I started putting the concepts I had learned into practice through this project.
+
+The project focuses on automating a user journey on the **Ndosi Web Application**, covering everything from logging into the application to navigating through the website and placing an order.
 
 This project represents my first hands-on implementation of Selenium automation and demonstrates how I have applied the theoretical concepts learned during my training.
 
-PROJECT OVERVIEW
+---
+
+## 🎯 PROJECT OVERVIEW
 
 The main objective is to automate a basic user purchasing journey while exploring the structure and organization of a Selenium automation framework.
 
-Automated scenarios include:
+**Automated scenarios include:**
 
-User login using valid credentials.
+- User login using valid credentials.
+- Navigating through the application.
+- Interacting with different web elements.
+- Completing the purchase flow.
+- Placing an order.
 
-Navigating through the application.
+---
 
-Interacting with different web elements.
+## 📂 PROJECT STRUCTURE
 
-Completing the purchase flow.
+The project follows a structured approach using the **Page Object Model (POM)**, with separate packages for page classes, test cases, test data, utilities and reporting.
 
-Placing an order.
+![Project Structure](https://github.com/user-attachments/assets/7f891c0e-3c70-4a12-84a0-bcaaf30e8df8)
 
-PROJECT STRUCTURE 
+---
 
+## ⚙️ FRAMEWORK & CONCEPTS IMPLEMENTED
 
-<img width="616" height="897" alt="image" src="https://github.com/user-attachments/assets/7f891c0e-3c70-4a12-84a0-bcaaf30e8df8" />
-
-FRAMEWORK & CONCEPTS IMPLEMENTED
-
-1. Page Object Model (POM)
+### 1. Page Object Model (POM)
 
 Implemented the Page Object Model design pattern to organize the automation framework. Page classes contain the web elements and interactions associated with different pages, helping separate page functionality from test execution.
 
-2. Web Elements & Locators
+### 2. Web Elements & Locators
 
 Worked with Selenium WebElements and different locator strategies to identify and interact with elements on the application.
 
-3. Excel Test Data Management
+### 3. Excel Test Data Management
 
-Used Apache POI to read test data from an Excel spreadsheet (TestData.xlsx), particularly user login credentials, instead of hardcoding the data directly into test methods.
+Used **Apache POI** to read test data from an Excel spreadsheet (`TestData.xlsx`), particularly user login credentials, instead of hardcoding the data directly into test methods.
 
-4. Screenshots
+### 4. Screenshots
 
 Implemented screenshot functionality to capture images during test execution, providing visual evidence of test activities and assisting with debugging.
 
-5. WebDriverWait
+### 5. WebDriverWait
 
-Applied explicit waits using WebDriverWait to handle synchronization and ensure that elements are ready for interaction before executing actions.
+Applied explicit waits using `WebDriverWait` to handle synchronization and ensure that elements are ready for interaction before executing actions.
 
-6. TestNG
+### 6. TestNG
 
 Explored TestNG features, including:
 
-Test method priorities.
+- Test method priorities.
+- Test dependencies.
+- Organizing and executing test cases.
 
-Test dependencies.
+### 7. Test Reporting
 
-Organizing and executing test cases.
+Created an initial reporting structure using **Extent Reports**. Report configuration and integration are still in progress.
 
-7. Test Reporting
+---
 
-Created an initial reporting structure using Extent Reports. Report configuration and integration are still in progress.
-
-
-WHAT THIS PROJECT DEMONSTRATES
+## 💡 WHAT THIS PROJECT DEMONSTRATES
 
 Through this project, I have gained practical exposure to:
 
-Building and organizing a Selenium automation testing project.
+- Building and organizing a Selenium automation testing project.
+- Applying the Page Object Model design pattern.
+- Automating login and purchasing workflows.
+- Managing external test data using Excel.
+- Working with Selenium WebElements and locators.
+- Handling synchronization using explicit waits.
+- Capturing screenshots during test execution.
+- Managing test execution using TestNG priorities and dependencies.
+- Exploring external test reporting with Extent Reports.
 
-Applying the Page Object Model design pattern.
+---
 
-Automating login and purchasing workflows.
+## 🛠️ TECHNOLOGIES AND TOOLS
 
-Managing external test data using Excel.
+| Technology | Purpose |
+|:---|:---|
+| **Java** | Programming language used for automation scripts. |
+| **Selenium WebDriver** | Browser automation and interaction with web elements. |
+| **TestNG** | Test execution, priorities and test dependencies. |
+| **Maven** | Project and dependency management. |
+| **Apache POI** | Reading test data from Excel spreadsheets. |
+| **Extent Reports** | External test reporting (configuration in progress). |
+| **IntelliJ IDEA** | Development environment. |
+| **Git & GitHub** | Version control and project management. |
 
-Working with Selenium WebElements and locators.
+---
 
-Handling synchronization using explicit waits.
+## 🙌 ACKNOWLEDGMENTS
 
-Capturing screenshots during test execution.
+This project was developed as part of my learning experience through the **Ndosi Test Automation Bootcamp**.
 
-Managing test execution using TestNG priorities and dependencies.
+It represents the practical application of the Selenium fundamentals covered during my first month of training and the beginning of my journey towards becoming a **Software Test Automation Engineer**.
 
-Exploring external test reporting with Extent Reports.
-
-TECHNOLOGIES AND TOOLS
-
-Technology
-
-Purpose
-
-Java
-
-Programming language used for automation scripts.
-
-Selenium WebDriver
-
-Browser automation and interaction with web elements.
-
-TestNG
-
-Test execution, priorities and test dependencies.
-
-Maven
-
-Project and dependency management.
-
-Apache POI
-
-Reading test data from Excel spreadsheets.
-
-Extent Reports
-
-External test reporting (configuration in progress).
-
-IntelliJ IDEA
-
-Development environment.
-
-Git & GitHub
-
-Version control and project management.
-
-ACKNOWLEDGMENTS
-
-This project was developed as part of my learning experience through the Ndosi Test Automation Bootcamp.
-
-It represents the practical application of the Selenium fundamentals covered during my first month of training and the beginning of my journey towards becoming a Software Test Automation Engineer.
-
-
+**One project at a time. One concept at a time. Always learning!**
