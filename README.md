@@ -107,6 +107,6 @@ Through this project, I have gained practical exposure to:
 
 This project was developed as part of my learning experience through the **Ndosi Test Automation Bootcamp**.
 
-It represents the practical application of the Selenium fundamentals covered during my first month of training and the beginning of my journey towards becoming a **Software Test Automation Engineer**.
+It represents the practical application of the Selenium fundamentals covered during my second month of training and the beginning of my journey towards becoming a **Software Test Automation Engineer**.
 
 **One project at a time. One concept at a time. Always learning!**
